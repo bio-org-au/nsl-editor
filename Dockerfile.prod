@@ -22,7 +22,7 @@
 # the build context, because production.rb loads the config at boot and
 # database.yml is ERB. The TeamCity build script already copies .nsl in.
 
-ARG RUBY_VERSION=3.4.12
+ARG RUBY_VERSION=4.0.10
 
 # ---------------------------------------------------------------------------
 # Build stage: the same steps as the existing TeamCity tarball build
