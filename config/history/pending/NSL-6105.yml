@@ -1,4 +1,0 @@
-- :date: 24-December-2026
-  :jira_id: '6105'
-  :description: |-
-    Batch review: Reviewers can now switch the search target to a batch whose name contains an apostrophe
